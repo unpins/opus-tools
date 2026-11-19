@@ -48,11 +48,11 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1794667688,
-        "narHash": "sha256-bZc2gwaQzcpLu+h1+ad4mMY/8GXDb1SB6z8AeAJOWIo=",
+        "lastModified": 1795108742,
+        "narHash": "sha256-492clrJSz25nGqwna09WX2GZExM0GWVrZCAG6L6/COg=",
         "owner": "unpins",
         "repo": "nix-lib",
-        "rev": "79e8ecfec681092d110664b8f6509ccd2b22712e",
+        "rev": "0b0e92914c9cd25fad872a71f4bbd5edf8237a87",
         "type": "github"
       },
       "original": {
